@@ -1,4 +1,4 @@
-# ccp
+# dollop
 Frequency Hopping Spread Spectrum (FHSS) is a method of transmitting radio signals by continuously switching ("hopping") over various frequencies determined by a pseudo random code. 
 To know more about it, you can refer to the ppt in the repository [FHSS_intro.ppt](https://drive.google.com/file/d/0B4muVK8fR0IdWVF0VkliTzBlSkk/view?usp=sharing)
 
